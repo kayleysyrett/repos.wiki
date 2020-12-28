@@ -82,5 +82,5 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 * Open from file feature for products in the stock list 
 * Save file feature for products to the stock list
 * Reporting features i.e. number of sales, total holding stock in £ etc.
-* Edit a product feature
+* Edit a product feature/ add a picture for the product
 * Add cost price & sale price exc/inc VAT for reporting purposes
